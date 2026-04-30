@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Распознавание текста на изображении</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1 id="title">Распознавание текста на изображении</h1>
+
+        <section id="error" class="error" hidden>
+            <strong class="error-name"></strong>
+            <p class="error-message"></p>
+        </section>
+
+        <section id="result-image" hidden>
+            <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="Изображение с полигонами вокруг распознанных участков">
+        </section>
+
+        <table id="result-table" hidden>
+            <thead>
+                <tr>
+                    <th>№</th>
+                    <th>Кусок</th>
+                    <th>Слово</th>
+                    <th>Точность</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+        <form id="upload-form">
+            <label for="image-input">Загрузите изображение для распознавания</label>
+            <p>Поддерживаются форматы JPEG, PNG, WEBP. После загрузки изображение будет обработано, а распознанные слова появятся в таблице ниже.</p>
+            <input id="image-input" type="file" name="image" accept="image/jpeg,image/png,image/webp" required>
+            <button type="submit">Распознать</button>
+        </form>
+    </div>
+    <script type="module" src="app.js"></script>
+</body>
+</html>

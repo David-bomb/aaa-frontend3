@@ -1,0 +1,20 @@
+{
+  "name": "frontend-3-dz",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint app.js app.test.js && html-validate index.html",
+    "lint:js": "eslint app.js app.test.js",
+    "lint:html": "html-validate index.html",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.13.0",
+    "eslint": "^9.13.0",
+    "globals": "^15.11.0",
+    "html-validate": "^9.0.0",
+    "jsdom": "^25.0.0",
+    "vitest": "^2.1.0"
+  }
+}
